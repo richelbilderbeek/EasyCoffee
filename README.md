@@ -1,5 +1,7 @@
 # EasyCoffee
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/easycoffee/).
+
 Guide to make excellent coffee in one minute without using specialized machines.
 
 You can also read the [FAQ](FAQ.md).
