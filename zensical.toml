@@ -5,22 +5,28 @@ repo_url = "https://github.com/richelbilderbeek/easycoffee"
 edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_css = [
+  "stylesheets/coffee.css",
+]
+
 extra_javascript = [
   "javascripts/goatcounter.js",
 ]
 
 nav = [
   { "Start" = "README.md" },
+  { "Guide" = "guide.md" },
   { "FAQ" = "FAQ.md" },
 ]
 
 [project.theme]
 # https://zensical.org/docs/setup/basics/?h=theme#theme-variant
 variant = "classic"
-palette.primary = "orange"
+palette.primary = "custom"
+palette.accent = "custom"
 
-favicon = "r_written.svg"
-logo = "r_written.svg"
+favicon = "easycoffee_logo.svg"
+logo = "easycoffee_logo.svg"
 
 # https://zensical.org/docs/setup/language/
 language = "en"

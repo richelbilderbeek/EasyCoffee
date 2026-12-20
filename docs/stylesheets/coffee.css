@@ -1,0 +1,29 @@
+/* Coffee theme: espresso, crema and milk-foam colours */
+:root, [data-md-color-scheme="default"] {
+  --md-primary-fg-color: #4b2e20;        /* espresso */
+  --md-primary-fg-color--light: #6f4e37; /* coffee */
+  --md-primary-fg-color--dark: #3b2418;  /* dark roast */
+  --md-primary-bg-color: #f3e3c7;        /* milk foam */
+  --md-accent-fg-color: #c8915a;         /* crema */
+  --md-default-bg-color: #fbf6ee;        /* paper cup */
+  --md-typeset-a-color: #8b5a2b;         /* caramel */
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #3b2418;
+  --md-primary-bg-color: #f3e3c7;
+  --md-accent-fg-color: #e0b07a;
+  --md-default-bg-color: #1f1510;        /* black coffee */
+  --md-typeset-a-color: #e0b07a;
+}
+
+.md-typeset h1, .md-typeset h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--md-primary-fg-color--light, #6f4e37);
+}
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2 { color: #e0b07a; }
+
+.md-typeset img { border-radius: 0.6rem; }
+
+.md-footer { background-color: #3b2418; }
