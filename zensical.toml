@@ -2,7 +2,7 @@
 site_name = "EasyCoffee"
 site_url = "https://richelbilderbeek.github.io/easycoffee/"
 repo_url = "https://github.com/richelbilderbeek/easycoffee"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
