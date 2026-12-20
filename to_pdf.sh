@@ -1,1 +1,1 @@
-pandoc README.md FAQ.md -o EasyCoffee.pdf
+pandoc README.md docs/FAQ.md -o EasyCoffee.pdf

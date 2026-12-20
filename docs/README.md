@@ -2,7 +2,7 @@
 
 Guide to make excellent coffee in one minute without using specialized machines.
 
-You can also read the [FAQ](https://github.com/richelbilderbeek/easycoffee/blob/master/FAQ.md).
+You can also read the [FAQ](FAQ.md).
 
 Or download the [PDF](https://github.com/richelbilderbeek/easycoffee/blob/master/EasyCoffee.pdf).
 
@@ -54,4 +54,4 @@ Your excellent coffee is done! Thanks to this guide you can now make the perfect
 
 ![8](https://raw.githubusercontent.com/richelbilderbeek/easycoffee/master/Pics/8.jpg)
 
-If you have any questions, you can read the [FAQ](https://github.com/richelbilderbeek/easycoffee/blob/master/FAQ.md).
+If you have any questions, you can read the [FAQ](FAQ.md).
